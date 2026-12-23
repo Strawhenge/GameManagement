@@ -1,4 +1,5 @@
-﻿using Strawhenge.Common.Unity;
+﻿using Strawhenge.Common.Unity.Extensions;
+using Strawhenge.Common.Unity.Logging;
 using Strawhenge.GameManagement.CurrentSaveData;
 using Strawhenge.GameManagement.Loading;
 using Strawhenge.GameManagement.SaveRepository;

@@ -5,10 +5,10 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="functionalutilities" Version="1.2.5" />
+      <PackageReference Include="functionalutilities" Version="1.3.0" />
     </ItemGroup>
 
     <Target Name="PostBuild" AfterTargets="PostBuildEvent">
-        <Exec Command="xcopy /Y &quot;$(TargetPath)&quot; &quot;$(SolutionDir)\..\Strawhenge.GameManagement.Unity\Assets\Package\Runtime&quot;"/>
+        <Exec Command="xcopy /Y &quot;$(TargetPath)&quot; &quot;$(SolutionDir)\..\Strawhenge.GameManagement.Unity\Assets\Package\Runtime&quot;" />
     </Target>
 </Project>

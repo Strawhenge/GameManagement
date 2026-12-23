@@ -6,6 +6,8 @@ namespace Strawhenge.GameManagement.Unity.Tests
 {
     class TestContextLogger : ILogger
     {
+        public bool IsEnabled(LogLevel level) => true;
+
         public void LogInformation(string message) => TestContext.Progress.WriteLine($"[Info] {message}");
 
         public void LogWarning(string message) => TestContext.Progress.WriteLine($"[Warning] {message}");
